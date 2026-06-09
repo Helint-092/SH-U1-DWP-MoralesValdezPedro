@@ -1,0 +1,16 @@
+{% extends 'layout.html' %}
+{% block content %}
+  <h2 class="text-2xl font-semibold mb-3">Mapa del sitio</h2>
+  <h3 class="font-semibold">Secciones principales</h3>
+  <ul class="list-disc ml-6 mb-3">
+    {% for s in sections.principales %}<li>{{ s }}</li>{% endfor %}
+  </ul>
+  <h3 class="font-semibold">Secciones secundarias</h3>
+  <ul class="list-disc ml-6 mb-3">
+    {% for s in sections.secundarias %}<li>{{ s }}</li>{% endfor %}
+  </ul>
+  <h3 class="font-semibold">Elementos adicionales</h3>
+  <ul class="list-disc ml-6">
+    {% for s in sections.adicionales %}<li>{{ s }}</li>{% endfor %}
+  </ul>
+{% endblock %}

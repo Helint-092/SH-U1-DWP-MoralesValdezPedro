@@ -1,0 +1,4 @@
+Flask==2.3.3
+Flask_SQLAlchemy==3.0.3
+Flask_WTF==1.1.1
+Werkzeug==2.3.7

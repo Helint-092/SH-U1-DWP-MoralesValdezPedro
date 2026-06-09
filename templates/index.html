@@ -1,0 +1,11 @@
+{% extends 'layout.html' %}
+{% block content %}
+  <h1 class="text-3xl font-bold mb-4">Bienvenido a MiSitio</h1>
+  <p class="mb-4">Secciones principales: Inicio, Registro, Iniciar sesión, Ayuda, Contáctanos.</p>
+  <div class="grid grid-cols-2 gap-4">
+    <a href="/register" class="p-4 bg-white rounded shadow">Registrar</a>
+    <a href="/login" class="p-4 bg-white rounded shadow">Iniciar sesión</a>
+    <a href="/sitemap" class="p-4 bg-white rounded shadow">Mapa del sitio</a>
+    <a href="/help" class="p-4 bg-white rounded shadow">Ayuda</a>
+  </div>
+{% endblock %}
